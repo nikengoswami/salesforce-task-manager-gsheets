@@ -1,0 +1,33 @@
+.badge {
+    display: inline-block;
+    padding: 0.35rem 0.85rem;
+    border-radius: 50px;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-align: center;
+    white-space: nowrap;
+}
+
+.badge-completed {
+    background-color: rgba(76, 175, 80, 0.2);
+    color: #2e7d32;
+    border: 1px solid rgba(76, 175, 80, 0.3);
+}
+
+.badge-in-progress {
+    background-color: rgba(33, 150, 243, 0.2);
+    color: #1565c0;
+    border: 1px solid rgba(33, 150, 243, 0.3);
+}
+
+.badge-not-started {
+    background-color: rgba(255, 152, 0, 0.2);
+    color: #e65100;
+    border: 1px solid rgba(255, 152, 0, 0.3);
+}
+
+.badge-deferred {
+    background-color: rgba(156, 39, 176, 0.2);
+    color: #6a1b9a;
+    border: 1px solid rgba(156, 39, 176, 0.3);
+}

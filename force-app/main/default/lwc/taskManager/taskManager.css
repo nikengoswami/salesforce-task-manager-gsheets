@@ -1,0 +1,15 @@
+/* Sync Status Banner */
+.sync-status-banner {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    padding: 0.75rem 1rem;
+    background-color: #f3f3f3;
+    border: 1px solid #dddbda;
+    border-radius: 0.25rem;
+    color: #3e3e3c;
+}
+
+.sync-status-banner lightning-icon {
+    color: #0176d3;
+}
